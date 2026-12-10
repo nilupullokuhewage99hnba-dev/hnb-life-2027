@@ -5,25 +5,27 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>2027 නව වසරේ සුබ ඇරඹුම | NILUPUL LOKUHEWAGE - HNB Life Deniyaya</title>
     
-    <!-- WhatsApp & Social Media Link Preview -->
-    <meta property="og:title" content="✨ 2027 නව වසරේ සුබ ගනුදෙනු ඇරඹුම | HNB Life Deniyaya">
-    <meta property="og:description" content="2027 ජනවාරි 04 උදෑසන 10:02 ට | NILUPUL LOKUHEWAGE වෙතින් ඔබට විශේෂ VIP ආරාධනාවක්!">
+    <!-- WhatsApp Link Preview -->
+    <meta property="og:title" content="🇱🇰 2027 නව වසරේ සුබ ගනුදෙනු ඇරඹුම | HNB Life Deniyaya">
+    <meta property="og:description" content="දෙනියායේ සුන්දරත්වය සමඟ 2027 ජනවාරි 04 උදෑසන 10:02 ට | NILUPUL LOKUHEWAGE වෙතින් විශේෂ ආරාධනාවක්!">
     <meta property="og:type" content="website">
-    
-    <!-- Fonts & Animation Libraries -->
+
+    <!-- Fonts & Icons -->
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Noto+Sans+Sinhala:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <style>
         :root {
-            --bg-dark: #04100C;
-            --bg-card: rgba(14, 38, 30, 0.72);
+            --bg-deep: #030F0B;
+            --bg-glass: rgba(12, 36, 28, 0.72);
             --gold: #F5C542;
-            --gold-bright: #FFE89E;
+            --gold-glow: #FFE699;
+            --tea-green: #16A34A;
             --emerald: #00A86B;
-            --text-light: #F4F7F5;
-            --text-muted: #A3B8B0;
+            --maroon: #7F1D1D;
+            --text-main: #F8FAFC;
+            --text-sub: #B8CEC5;
         }
 
         * {
@@ -33,31 +35,28 @@
         }
 
         body {
-            background-color: var(--bg-dark);
-            color: var(--text-light);
+            background-color: var(--bg-deep);
+            color: var(--text-main);
             font-family: 'Plus Jakarta Sans', 'Noto Sans Sinhala', sans-serif;
             overflow-x: hidden;
-            background-image: 
-                radial-gradient(circle at 10% 15%, rgba(0, 168, 107, 0.22) 0%, transparent 45%),
-                radial-gradient(circle at 90% 80%, rgba(245, 197, 66, 0.18) 0%, transparent 50%);
+            background-image:
+                radial-gradient(circle at 15% 10%, rgba(22, 163, 74, 0.22) 0%, transparent 45%),
+                radial-gradient(circle at 85% 75%, rgba(245, 197, 66, 0.16) 0%, transparent 50%);
         }
 
         /* Floating Golden Particles */
         #particles-js {
             position: fixed;
-            width: 100%;
-            height: 100%;
-            top: 0;
-            left: 0;
+            inset: 0;
             z-index: 0;
             pointer-events: none;
         }
 
-        /* Cinematic Curtain Intro Screen */
+        /* INTRO SCREEN WITH ANIMATED PUNKALASA & OIL LAMP */
         #intro-screen {
             position: fixed;
             inset: 0;
-            background: radial-gradient(circle at center, #0d2e23 0%, #030a08 100%);
+            background: radial-gradient(circle at top, #12382b 0%, #05140f 65%, #020806 100%);
             z-index: 9999;
             display: flex;
             flex-direction: column;
@@ -65,410 +64,489 @@
             justify-content: center;
             text-align: center;
             padding: 24px;
-            transition: opacity 0.9s cubic-bezier(0.4, 0, 0.2, 1), visibility 0.9s ease;
+            transition: opacity 0.9s ease, visibility 0.9s ease;
         }
 
-        .lamp-container {
+        .sri-motif-ring {
             position: relative;
-            width: 100px;
-            height: 100px;
+            width: 132px;
+            height: 132px;
             display: flex;
             align-items: center;
             justify-content: center;
-            margin-bottom: 22px;
+            margin-bottom: 18px;
         }
 
-        .lamp-ring {
+        .rotating-mandala {
             position: absolute;
             inset: 0;
-            border-radius: 50%;
-            border: 2px dashed rgba(245, 197, 66, 0.6);
-            animation: spinSlow 12s linear infinite;
+            animation: spinMandala 18s linear infinite;
         }
 
-        .lamp-glow {
-            width: 76px;
-            height: 76px;
-            border-radius: 50%;
-            background: radial-gradient(circle, rgba(245,197,66,0.35) 0%, rgba(245,197,66,0.05) 70%);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 36px;
-            color: var(--gold);
-            animation: pulseGlow 1.8s infinite alternate;
-        }
-
-        @keyframes spinSlow {
+        @keyframes spinMandala {
             100% { transform: rotate(360deg); }
         }
 
-        @keyframes pulseGlow {
-            0% { transform: scale(0.95); box-shadow: 0 0 15px rgba(245,197,66,0.3); }
-            100% { transform: scale(1.08); box-shadow: 0 0 38px rgba(245,197,66,0.85); }
+        .flame-flicker {
+            transform-origin: 50% 80%;
+            animation: flameDance 1.4s ease-in-out infinite alternate;
         }
 
-        .open-btn {
-            margin-top: 28px;
-            padding: 16px 38px;
-            background: linear-gradient(90deg, #C89B2B, #F8D365, #C89B2B);
-            background-size: 200% auto;
-            color: #04100C;
+        @keyframes flameDance {
+            0% { transform: scale(0.95) rotate(-2deg); filter: drop-shadow(0 0 8px #F5C542); }
+            100% { transform: scale(1.08) rotate(2deg); filter: drop-shadow(0 0 20px #FFE699); }
+        }
+
+        .open-vip-btn {
+            margin-top: 24px;
+            padding: 15px 36px;
             border: none;
             border-radius: 50px;
+            background: linear-gradient(90deg, #B8860B, #F5C542, #FFE699, #F5C542, #B8860B);
+            background-size: 250% auto;
+            color: #04100C;
             font-weight: 800;
-            font-size: 16px;
-            letter-spacing: 0.5px;
+            font-size: 15.5px;
             cursor: pointer;
-            box-shadow: 0 12px 30px rgba(245, 197, 66, 0.4);
-            animation: shimmerBtn 2.5s infinite linear;
-            transition: transform 0.3s ease;
+            box-shadow: 0 12px 30px rgba(245, 197, 66, 0.38);
+            animation: goldFlow 3s linear infinite;
+            transition: transform 0.25s ease;
         }
 
-        @keyframes shimmerBtn {
+        @keyframes goldFlow {
             0% { background-position: 0% center; }
-            100% { background-position: 200% center; }
+            100% { background-position: 250% center; }
         }
 
-        .open-btn:hover {
-            transform: scale(1.06);
+        .open-vip-btn:hover {
+            transform: scale(1.05);
         }
 
-        /* Main Layout Container */
-        .container {
+        /* MAIN WRAPPER */
+        .app-wrap {
             position: relative;
             z-index: 2;
-            max-width: 520px;
+            max-width: 530px;
             margin: 0 auto;
-            padding: 22px 16px 60px;
+            padding: 20px 15px 65px;
         }
 
-        /* Top Brand Bar */
-        .brand-bar {
+        /* Sri Lankan Kandyan / Traditional Gold Border Accent */
+        .kandyan-border-top {
+            height: 6px;
+            border-radius: 99px;
+            background: repeating-linear-gradient(
+                90deg,
+                var(--gold) 0px,
+                var(--gold) 12px,
+                #00A86B 12px,
+                #00A86B 20px,
+                #D97706 20px,
+                #D97706 28px
+            );
+            margin-bottom: 14px;
+            box-shadow: 0 0 15px rgba(245, 197, 66, 0.35);
+        }
+
+        /* Header Bar */
+        .top-header {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding: 12px 18px;
             background: rgba(255, 255, 255, 0.04);
-            border: 1px solid rgba(245, 197, 66, 0.3);
-            border-radius: 16px;
+            border: 1px solid rgba(245, 197, 66, 0.32);
             backdrop-filter: blur(14px);
-            margin-bottom: 20px;
+            padding: 12px 16px;
+            border-radius: 18px;
+            margin-bottom: 18px;
         }
 
-        .company-badge {
+        .brand-hnb {
             font-weight: 800;
             font-size: 15px;
             color: var(--gold);
-            letter-spacing: 0.8px;
             display: flex;
             align-items: center;
             gap: 8px;
         }
 
-        .branch-tag {
+        .deniyaya-badge {
             font-size: 12px;
-            background: rgba(0, 168, 107, 0.25);
-            color: #6EE7B7;
+            font-weight: 700;
+            color: #86EFAC;
+            background: rgba(22, 163, 74, 0.22);
+            border: 1px solid rgba(134, 239, 172, 0.35);
             padding: 5px 12px;
             border-radius: 20px;
-            border: 1px solid rgba(110, 231, 183, 0.35);
-            font-weight: 600;
         }
 
-        /* Hero Section with Deniyaya Misty Hills */
-        .hero-card {
+        /* HERO WITH DRIFTING DENIYAYA MIST ANIMATION */
+        .deniyaya-hero {
             position: relative;
             border-radius: 26px;
             overflow: hidden;
-            border: 1px solid rgba(245, 197, 66, 0.4);
-            background: linear-gradient(180deg, rgba(4,16,12,0.15) 0%, rgba(4,16,12,0.88) 65%, rgba(4,16,12,0.98) 100%),
-                        url('https://images.unsplash.com/photo-1586861635167-e5223aadc9fe?auto=format&fit=crop&w=900&q=80') center/cover no-repeat;
-            padding: 150px 22px 30px;
+            border: 1px solid rgba(245, 197, 66, 0.45);
+            min-height: 360px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 26px 20px;
             text-align: center;
+            margin-bottom: 20px;
             box-shadow: 0 22px 50px rgba(0, 0, 0, 0.65);
-            margin-bottom: 22px;
         }
 
-        .vip-pill {
+        /* Sri Lanka Tea Hills / Highland Landscape Image */
+        .hero-bg-photo {
+            position: absolute;
+            inset: 0;
+            background: url('https://images.unsplash.com/photo-1546708973-b33954fdf243?auto=format&fit=crop&w=1000&q=80') center/cover no-repeat;
+            transform: scale(1.06);
+            animation: slowZoom 18s ease-in-out infinite alternate;
+            z-index: 1;
+        }
+
+        @keyframes slowZoom {
+            0% { transform: scale(1.03); }
+            100% { transform: scale(1.13); }
+        }
+
+        /* Drifting Deniyaya / Sinharaja Mist Overlay */
+        .mist-layer {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(
+                90deg,
+                rgba(255, 255, 255, 0.0) 0%,
+                rgba(226, 245, 236, 0.16) 35%,
+                rgba(255, 255, 255, 0.04) 70%,
+                rgba(226, 245, 236, 0.14) 100%
+            );
+            background-size: 200% 100%;
+            animation: driftMist 14s linear infinite;
+            z-index: 2;
+            pointer-events: none;
+        }
+
+        @keyframes driftMist {
+            0% { background-position: 0% 0%; }
+            100% { background-position: 200% 0%; }
+        }
+
+        .hero-gradient-scrim {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(3, 15, 11, 0.15) 0%, rgba(3, 15, 11, 0.78) 60%, rgba(3, 15, 11, 0.97) 100%);
+            z-index: 3;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 4;
+        }
+
+        .vip-tag {
             display: inline-block;
-            background: rgba(245, 197, 66, 0.18);
-            border: 1px solid rgba(245, 197, 66, 0.5);
-            color: var(--gold-bright);
+            background: rgba(245, 197, 66, 0.2);
+            border: 1px solid rgba(245, 197, 66, 0.55);
+            color: var(--gold-glow);
+            padding: 5px 14px;
+            border-radius: 99px;
             font-size: 12px;
             font-weight: 700;
-            padding: 5px 14px;
-            border-radius: 50px;
-            margin-bottom: 12px;
-            letter-spacing: 0.5px;
+            margin-bottom: 10px;
         }
 
-        .hero-title {
-            font-family: 'Noto Sans Sinhala', sans-serif;
-            font-size: 27px;
+        .hero-h1 {
+            font-size: 26px;
             font-weight: 800;
             line-height: 1.3;
-            background: linear-gradient(to right, #FFFFFF, #F5C542, #FFFFFF);
+            background: linear-gradient(90deg, #FFFFFF, #F5C542, #FFFFFF);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             margin-bottom: 10px;
         }
 
-        .sinhala-greeting {
-            font-size: 14.5px;
-            color: #E2E8F0;
+        .hero-desc {
+            font-size: 14px;
             line-height: 1.65;
+            color: #E2E8F0;
         }
 
-        /* Executive Host Card with Portrait Photo */
-        .host-card {
-            background: linear-gradient(145deg, rgba(16, 44, 35, 0.85), rgba(7, 22, 17, 0.95));
+        /* HOST CARD WITH PHOTO */
+        .host-box {
+            background: linear-gradient(145deg, rgba(15, 42, 33, 0.88), rgba(6, 20, 15, 0.96));
             border: 1px solid rgba(245, 197, 66, 0.45);
             border-radius: 24px;
-            padding: 24px 20px;
+            padding: 24px 18px;
             text-align: center;
-            backdrop-filter: blur(16px);
-            margin-bottom: 22px;
-            position: relative;
-            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.45);
+            margin-bottom: 20px;
+            box-shadow: 0 16px 35px rgba(0, 0, 0, 0.45);
         }
 
-        .avatar-wrapper {
+        .photo-frame {
             position: relative;
-            width: 118px;
-            height: 118px;
+            width: 122px;
+            height: 122px;
             margin: 0 auto 14px;
         }
 
-        .avatar-ring {
+        .photo-orbit {
             position: absolute;
             inset: -5px;
             border-radius: 50%;
-            background: conic-gradient(from 0deg, #F5C542, transparent, #00A86B, #F5C542);
-            animation: spinSlow 6s linear infinite;
+            background: conic-gradient(#F5C542, #16A34A, #FFE699, #F5C542);
+            animation: spinMandala 7s linear infinite;
         }
 
-        .avatar-img {
+        .host-photo {
             position: relative;
+            z-index: 2;
             width: 100%;
             height: 100%;
             border-radius: 50%;
             object-fit: cover;
             object-position: center top;
             border: 3px solid #04100C;
-            z-index: 2;
         }
 
-        .verified-icon {
-            position: absolute;
-            bottom: 2px;
-            right: 2px;
-            background: var(--gold);
-            color: #04100C;
-            width: 28px;
-            height: 28px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 13px;
-            border: 2px solid #04100C;
-            z-index: 3;
-        }
-
-        .host-label {
+        .host-title-sub {
             font-size: 11px;
             letter-spacing: 2px;
-            color: var(--text-muted);
             text-transform: uppercase;
+            color: var(--text-sub);
         }
 
-        .host-name {
+        .host-brand-name {
             font-family: 'Cinzel', serif;
             font-size: 22px;
             font-weight: 800;
             color: var(--gold);
-            margin: 5px 0 4px;
-            letter-spacing: 1px;
+            margin: 5px 0 3px;
         }
 
-        .host-role {
+        .host-branch {
             font-size: 13.5px;
-            color: #6EE7B7;
             font-weight: 600;
+            color: #86EFAC;
         }
 
-        /* Auspicious Time & Venue Card */
-        .event-details {
-            background: var(--bg-card);
-            border: 1px solid rgba(245, 197, 66, 0.35);
-            border-radius: 24px;
-            padding: 22px 20px;
-            margin-bottom: 22px;
-            backdrop-filter: blur(14px);
-        }
-
-        .section-title {
+        /* SRI LANKA & DENIYAYA SHOWCASE CAROUSEL / GRID */
+        .section-heading {
             font-size: 16px;
             font-weight: 700;
             color: var(--gold);
-            margin-bottom: 14px;
+            margin: 8px 0 12px;
             display: flex;
             align-items: center;
-            gap: 9px;
+            gap: 8px;
         }
 
-        .detail-row {
+        .sl-showcase-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-bottom: 22px;
+        }
+
+        .sl-card {
+            position: relative;
+            height: 155px;
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid rgba(245, 197, 66, 0.35);
+            box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
+        }
+
+        .sl-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+
+        .sl-card:hover img {
+            transform: scale(1.12);
+        }
+
+        .sl-card-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, transparent 30%, rgba(3, 15, 11, 0.92) 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 12px;
+        }
+
+        .sl-card-overlay span {
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #FFF;
+        }
+
+        .sl-card-overlay small {
+            font-size: 10.5px;
+            color: var(--gold-glow);
+        }
+
+        /* EVENT DETAILS & COUNTDOWN */
+        .glass-card {
+            background: var(--bg-glass);
+            border: 1px solid rgba(245, 197, 66, 0.35);
+            border-radius: 24px;
+            padding: 20px;
+            backdrop-filter: blur(14px);
+            margin-bottom: 20px;
+        }
+
+        .info-row {
             display: flex;
             align-items: center;
             gap: 14px;
-            padding: 12px 0;
-            border-bottom: 1px solid rgba(255,255,255,0.08);
+            padding: 11px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
         }
 
-        .detail-row:last-of-type {
+        .info-row:last-of-type {
             border-bottom: none;
         }
 
-        .icon-box {
-            width: 44px;
-            height: 44px;
-            border-radius: 14px;
+        .info-icon {
+            width: 42px;
+            height: 42px;
+            border-radius: 13px;
             background: rgba(245, 197, 66, 0.14);
             border: 1px solid rgba(245, 197, 66, 0.35);
             display: flex;
             align-items: center;
             justify-content: center;
             color: var(--gold);
-            font-size: 18px;
+            font-size: 17px;
             flex-shrink: 0;
         }
 
-        .detail-text small {
+        .info-row small {
             display: block;
-            color: var(--text-muted);
-            font-size: 12px;
+            font-size: 11.5px;
+            color: var(--text-sub);
         }
 
-        .detail-text strong {
-            font-size: 15.5px;
+        .info-row strong {
+            font-size: 15px;
             color: #FFF;
         }
 
-        /* Live Countdown Timer */
-        .countdown-grid {
+        .countdown-row {
             display: grid;
             grid-template-columns: repeat(4, 1fr);
             gap: 8px;
-            margin-top: 16px;
+            margin-top: 14px;
         }
 
-        .time-box {
-            background: rgba(0, 0, 0, 0.4);
-            border: 1px solid rgba(245, 197, 66, 0.25);
+        .cd-box {
+            background: rgba(0, 0, 0, 0.42);
+            border: 1px solid rgba(245, 197, 66, 0.28);
             border-radius: 14px;
             padding: 10px 4px;
             text-align: center;
         }
 
-        .time-box span {
+        .cd-box span {
             display: block;
-            font-size: 20px;
+            font-size: 19px;
             font-weight: 800;
             color: var(--gold);
         }
 
-        .time-box label {
+        .cd-box label {
             font-size: 10px;
+            color: var(--text-sub);
             text-transform: uppercase;
-            color: var(--text-muted);
         }
 
-        /* Company Ratings Banner */
-        .rating-banner {
-            background: linear-gradient(135deg, rgba(245, 197, 66, 0.16), rgba(0, 168, 107, 0.16));
+        /* FITCH RATING CARD */
+        .rating-box {
+            background: linear-gradient(135deg, rgba(245, 197, 66, 0.16), rgba(22, 163, 74, 0.16));
             border: 1px solid rgba(245, 197, 66, 0.45);
             border-radius: 22px;
             padding: 18px;
-            margin-bottom: 22px;
             display: flex;
             align-items: center;
-            gap: 15px;
+            gap: 14px;
+            margin-bottom: 20px;
         }
 
-        .fitch-badge {
-            background: linear-gradient(135deg, #F5C542, #B8860B);
+        .rating-seal {
+            background: linear-gradient(135deg, #FFE699, #F5C542, #B8860B);
             color: #04100C;
-            font-weight: 800;
-            padding: 14px 12px;
+            padding: 13px 11px;
             border-radius: 16px;
             text-align: center;
-            min-width: 86px;
-            box-shadow: 0 8px 20px rgba(245, 197, 66, 0.3);
+            min-width: 84px;
+            font-weight: 800;
         }
 
-        .fitch-badge .grade {
-            font-size: 21px;
+        .rating-seal .val {
+            font-size: 20px;
             display: block;
-            line-height: 1.1;
         }
 
-        .fitch-badge .agency {
-            font-size: 10px;
+        .rating-seal .sub {
+            font-size: 9.5px;
             text-transform: uppercase;
-            letter-spacing: 0.5px;
         }
 
-        /* Benefits Cards */
-        .benefits-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 12px;
-            margin-bottom: 26px;
+        /* BENEFITS LIST */
+        .benefits-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 11px;
+            margin-bottom: 24px;
         }
 
-        .benefit-item {
-            background: var(--bg-card);
+        .benefit-card {
+            background: var(--bg-glass);
             border: 1px solid rgba(255, 255, 255, 0.09);
             border-radius: 18px;
-            padding: 16px;
+            padding: 15px;
             display: flex;
             align-items: flex-start;
-            gap: 14px;
-            transition: transform 0.3s ease, border-color 0.3s ease;
+            gap: 13px;
+            transition: transform 0.25s ease, border-color 0.25s ease;
         }
 
-        .benefit-item:hover {
-            transform: translateY(-3px);
+        .benefit-card:hover {
+            transform: translateY(-2px);
             border-color: rgba(245, 197, 66, 0.45);
         }
 
-        .benefit-item i {
+        .benefit-card i {
             color: var(--gold);
-            font-size: 20px;
-            margin-top: 3px;
+            font-size: 19px;
+            margin-top: 2px;
         }
 
-        .benefit-item h4 {
-            font-size: 15px;
+        .benefit-card h4 {
+            font-size: 14.5px;
             color: #FFF;
-            margin-bottom: 4px;
+            margin-bottom: 3px;
         }
 
-        .benefit-item p {
-            font-size: 13px;
-            color: var(--text-muted);
+        .benefit-card p {
+            font-size: 12.8px;
+            color: var(--text-sub);
             line-height: 1.5;
         }
 
-        /* Action Buttons */
-        .cta-group {
+        /* BUTTONS */
+        .action-stack {
             display: flex;
             flex-direction: column;
-            gap: 12px;
+            gap: 11px;
         }
 
-        .btn-whatsapp {
+        .wa-confirm-btn {
             display: flex;
             align-items: center;
             justify-content: center;
@@ -480,194 +558,237 @@
             border-radius: 16px;
             font-weight: 700;
             font-size: 15px;
-            box-shadow: 0 10px 25px rgba(37, 211, 102, 0.35);
-            transition: transform 0.2s ease;
+            box-shadow: 0 10px 24px rgba(37, 211, 102, 0.35);
         }
 
-        .btn-whatsapp:hover {
-            transform: scale(1.02);
-        }
-
-        .btn-row {
+        .dual-btns {
             display: grid;
             grid-template-columns: 1fr 1fr;
             gap: 10px;
         }
 
-        .btn-secondary {
+        .outline-gold-btn {
             display: flex;
             align-items: center;
             justify-content: center;
-            gap: 8px;
+            gap: 7px;
             background: rgba(255, 255, 255, 0.06);
-            border: 1px solid rgba(245, 197, 66, 0.35);
+            border: 1px solid rgba(245, 197, 66, 0.4);
             color: var(--gold);
             text-decoration: none;
             padding: 13px 10px;
             border-radius: 14px;
             font-weight: 600;
             font-size: 13px;
-            text-align: center;
         }
 
         footer {
             text-align: center;
-            margin-top: 32px;
+            margin-top: 30px;
             font-size: 12px;
-            color: var(--text-muted);
+            color: var(--text-sub);
         }
     </style>
 </head>
 <body>
 
-    <!-- Cinematic Intro Overlay -->
+    <!-- INTRO WITH ANIMATED MANDALA & OIL LAMP -->
     <div id="intro-screen">
-        <div class="lamp-container">
-            <div class="lamp-ring"></div>
-            <div class="lamp-glow">
-                <i class="fa-solid fa-fire-flame-curved"></i>
-            </div>
+        <div class="sri-motif-ring">
+            <!-- Rotating Traditional Mandala Ring -->
+            <svg class="rotating-mandala" viewBox="0 0 140 140" fill="none">
+                <circle cx="70" cy="70" r="65" stroke="#F5C542" stroke-width="1.5" stroke-dasharray="6 5" opacity="0.75"/>
+                <circle cx="70" cy="70" r="56" stroke="#16A34A" stroke-width="1" stroke-dasharray="3 6" opacity="0.7"/>
+                <path d="M70 4L74 14L70 24L66 14Z" fill="#F5C542"/>
+                <path d="M70 116L74 126L70 136L66 126Z" fill="#F5C542"/>
+                <path d="M4 70L14 66L24 70L14 74Z" fill="#F5C542"/>
+                <path d="M116 70L126 66L136 70L126 74Z" fill="#F5C542"/>
+            </svg>
+
+            <!-- Glowing Traditional Oil Lamp Flame SVG -->
+            <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+                <g class="flame-flicker">
+                    <path d="M32 6C32 6 22 17 22 24C22 29.5 26.5 34 32 34C37.5 34 42 29.5 42 24C42 17 32 6 32 6Z" fill="#FFE699"/>
+                    <path d="M32 14C32 14 27 20 27 24.5C27 27.3 29.2 29.5 32 29.5C34.8 29.5 37 27.3 37 24.5C37 20 32 14 32 14Z" fill="#F59E0B"/>
+                </g>
+                <!-- Lamp Bowl & Stand -->
+                <path d="M16 36H48C46 43 40 46 32 46C24 46 18 43 16 36Z" fill="#F5C542"/>
+                <rect x="29" y="46" width="6" height="8" fill="#D97706"/>
+                <ellipse cx="32" cy="55" rx="13" ry="3.5" fill="#F5C542"/>
+            </svg>
         </div>
-        <p style="color: var(--gold); letter-spacing: 2px; font-size: 12px; text-transform: uppercase; font-weight: 700;">HNB Life • Deniyaya Branch</p>
-        <h2 style="font-family: 'Noto Sans Sinhala', sans-serif; font-size: 23px; margin: 10px 0; color: #FFF;">2027 නව වසරේ සුබ ඇරඹුම</h2>
-        <p id="intro-guest-name" style="color: #6EE7B7; font-size: 15px; font-weight: 600; margin-bottom: 6px;">ආයුබෝවන්!</p>
-        <p style="color: var(--text-muted); font-size: 13.5px; max-width: 290px;">NILUPUL LOKUHEWAGE වෙතින් ඔබට එවූ සුවිශේෂී ඩිජිටල් ආරාධනාව විවෘත කරන්න</p>
-        <button class="open-btn" onclick="openInvitation()">
-            <i class="fa-solid fa-envelope-open-text"></i> ආරාධනාව විවෘත කරන්න
+
+        <p style="color: var(--gold); font-size: 12px; letter-spacing: 2px; font-weight: 700;">HNB LIFE • DENIYAYA BRANCH</p>
+        <h2 style="font-size: 22px; font-weight: 800; color: #FFF; margin: 8px 0 4px;">2027 නව වසරේ සුබ ඇරඹුම</h2>
+        <p id="intro-guest" style="color: #86EFAC; font-size: 14.5px; font-weight: 700; margin-bottom: 6px;">ආයුබෝවන්!</p>
+        <p style="color: var(--text-sub); font-size: 13px; max-width: 295px;">NILUPUL LOKUHEWAGE වෙතින් ඔබට එවූ සුවිශේෂී ඩිජිටල් ආරාධනාව විවෘත කරන්න</p>
+
+        <button class="open-vip-btn" onclick="openInvitation()">
+            <i class="fa-solid fa-sparkles"></i> ආරාධනාව විවෘත කරන්න
         </button>
     </div>
 
-    <!-- Floating Golden Particles -->
     <div id="particles-js"></div>
 
-    <div class="container">
-        <!-- Top Brand Header -->
-        <div class="brand-bar" data-aos="fade-down">
-            <div class="company-badge"><i class="fa-solid fa-shield-halved"></i> HNB LIFE</div>
-            <div class="branch-tag"><i class="fa-solid fa-location-dot"></i> Deniyaya Branch</div>
+    <div class="app-wrap">
+        <div class="kandyan-border-top"></div>
+
+        <!-- Top Header -->
+        <div class="top-header" data-aos="fade-down">
+            <div class="brand-hnb"><i class="fa-solid fa-shield-halved"></i> HNB LIFE</div>
+            <div class="deniyaya-badge"><i class="fa-solid fa-mountain-sun"></i> Deniyaya Branch</div>
         </div>
 
-        <!-- Hero Card -->
-        <div class="hero-card" data-aos="zoom-in">
-            <div class="vip-pill" id="guest-greeting"><i class="fa-solid fa-sparkles"></i> ආයුබෝවන් හිතවත!</div>
-            <h1 class="hero-title">2027 නව වසරේ සුබ ගනුදෙනු ඇරඹුම</h1>
-            <p class="sinhala-greeting">
-                දෙනියාය කඳුකරයේ සුන්දරත්වය සමඟින්, 2027 නව වසරේ ඔබේ සහ ඔබේ පවුලේ අනාගත සුරක්ෂිතතාවය වෙනුවෙන් නව ගනුදෙනු ආරම්භ කිරීමට සුබ නැකතින් එක්වන්න.
-            </p>
-        </div>
-
-        <!-- Executive Host Card with Your Photo -->
-        <div class="host-card" data-aos="fade-up" data-tilt data-tilt-max="6">
-            <div class="avatar-wrapper">
-                <div class="avatar-ring"></div>
-                <img src="nilupul.jpg" alt="Nilupul Lokuhewage" class="avatar-img">
-                <div class="verified-icon"><i class="fa-solid fa-check"></i></div>
+        <!-- Deniyaya Misty Tea Hills Hero -->
+        <div class="deniyaya-hero" data-aos="zoom-in">
+            <div class="hero-bg-photo"></div>
+            <div class="mist-layer"></div>
+            <div class="hero-gradient-scrim"></div>
+            <div class="hero-content">
+                <div class="vip-tag" id="hero-guest"><i class="fa-solid fa-crown"></i> ආයුබෝවන් හිතවත!</div>
+                <h1 class="hero-h1">2027 නව වසරේ සුබ ගනුදෙනු ඇරඹුම</h1>
+                <p class="hero-desc">
+                    දෙනියාය හරිත කඳුකරයේ සෞම්‍ය මීදුම සමඟින්, 2027 නව වසරේ ඔබේ සහ ඔබේ පවුලේ අනාගත සුරක්ෂිතතාවය සඳහා නව ගනුදෙනු සුබ නැකතින් ආරම්භ කරන්න.
+                </p>
             </div>
-            <div class="host-label">Your Trusted Financial & Protection Partner</div>
-            <div class="host-name">NILUPUL LOKUHEWAGE</div>
-            <div class="host-role">HNB Life • Deniyaya Branch</div>
         </div>
 
-        <!-- Auspicious Time & Venue -->
-        <div class="event-details" data-aos="fade-up">
-            <div class="section-title"><i class="fa-solid fa-calendar-check"></i> සුබ නැකැත් විස්තරය</div>
-            
-            <div class="detail-row">
-                <div class="icon-box"><i class="fa-regular fa-calendar"></i></div>
-                <div class="detail-text">
+        <!-- Personal Brand Host Card -->
+        <div class="host-box" data-aos="fade-up">
+            <div class="photo-frame">
+                <div class="photo-orbit"></div>
+                <img src="nilupul.jpg" alt="Nilupul Lokuhewage" class="host-photo">[span_1](start_span)[span_1](end_span)
+            </div>
+            <div class="host-title-sub">Your Trusted Protection & Investment Advisor</div>
+            <div class="host-brand-name">NILUPUL LOKUHEWAGE</div>
+            <div class="host-branch">HNB Life • Deniyaya Branch</div>
+        </div>
+
+        <!-- Sri Lanka & Deniyaya Unique Visual Showcase -->
+        <div class="section-heading" data-aos="fade-up">
+            <i class="fa-solid fa-leaf"></i> දෙනියායේ සහ ශ්‍රී ලංකාවේ අසිරිය
+        </div>
+        <div class="sl-showcase-grid" data-aos="fade-up">
+            <div class="sl-card">
+                <img src="https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?auto=format&fit=crop&w=700&q=80" alt="Sri Lanka Tea Estates">
+                <div class="sl-card-overlay">
+                    <span>දෙනියාය තේ කඳු</span>
+                    <small>Misty Southern Highlands</small>
+                </div>
+            </div>
+            <div class="sl-card">
+                <img src="https://images.unsplash.com/photo-1588598198321-9735fd52df0c?auto=format&fit=crop&w=700&q=80" alt="Sri Lanka Heritage">
+                <div class="sl-card-overlay">
+                    <span>හෙළ උරුමය & සුබ පැතුම්</span>
+                    <small>Auspicious New Year 2027</small>
+                </div>
+            </div>
+            <div class="sl-card">
+                <img src="https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&w=700&q=80" alt="Sri Lanka Tropical Nature">
+                <div class="sl-card-overlay">
+                    <span>සිංහරාජ හරිත සෙවණ</span>
+                    <small>Evergreen Strength & Growth</small>
+                </div>
+            </div>
+            <div class="sl-card">
+                <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=700&q=80" alt="Executive Financial Advisory">
+                <div class="sl-card-overlay">
+                    <span>HNB Life – Deniyaya</span>
+                    <small>Personalised Wealth Care</small>
+                </div>
+            </div>
+        </div>
+
+        <!-- Date, Time, Venue & Countdown -->
+        <div class="glass-card" data-aos="fade-up">
+            <div class="section-heading" style="margin-top: 0;"><i class="fa-solid fa-calendar-check"></i> සුබ නැකැත් විස්තරය</div>
+
+            <div class="info-row">
+                <div class="info-icon"><i class="fa-regular fa-calendar"></i></div>
+                <div>
                     <small>දිනය (Date)</small>
                     <strong>2027 ජනවාරි 04 (සඳුදා)</strong>
                 </div>
             </div>
 
-            <div class="detail-row">
-                <div class="icon-box"><i class="fa-regular fa-clock"></i></div>
-                <div class="detail-text">
+            <div class="info-row">
+                <div class="info-icon"><i class="fa-regular fa-clock"></i></div>
+                <div>
                     <small>සුබ වේලාව (Auspicious Time)</small>
                     <strong>පෙ.ව. 10:02 ට (10:02 AM)</strong>
                 </div>
             </div>
 
-            <div class="detail-row">
-                <div class="icon-box"><i class="fa-solid fa-building-columns"></i></div>
-                <div class="detail-text">
+            <div class="info-row">
+                <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <div>
                     <small>ස්ථානය (Venue)</small>
                     <strong>HNB Life – Deniyaya Branch</strong>
                 </div>
             </div>
 
-            <!-- Live Countdown -->
-            <div class="countdown-grid">
-                <div class="time-box"><span id="days">00</span><label>Days</label></div>
-                <div class="time-box"><span id="hours">00</span><label>Hours</label></div>
-                <div class="time-box"><span id="minutes">00</span><label>Mins</label></div>
-                <div class="time-box"><span id="seconds">00</span><label>Secs</label></div>
+            <div class="countdown-row">
+                <div class="cd-box"><span id="days">00</span><label>Days</label></div>
+                <div class="cd-box"><span id="hours">00</span><label>Hours</label></div>
+                <div class="cd-box"><span id="minutes">00</span><label>Mins</label></div>
+                <div class="cd-box"><span id="seconds">00</span><label>Secs</label></div>
             </div>
         </div>
 
-        <!-- Company Strength & Rating -->
-        <div class="section-title" data-aos="fade-up"><i class="fa-solid fa-award"></i> ශක්තිමත් විශ්වාසය (Company Strength)</div>
-        <div class="rating-banner" data-aos="fade-up">
-            <div class="fitch-badge">
-                <span class="grade">A+(lka)</span>
-                <span class="agency">Fitch Rating</span>
+        <!-- Fitch Rating -->
+        <div class="rating-box" data-aos="fade-up">
+            <div class="rating-seal">
+                <span class="val">A+(lka)</span>
+                <span class="sub">Fitch Rating</span>
             </div>
             <div>
-                <h4 style="font-size: 15px; color: #FFF; margin-bottom: 4px;">Fitch Ratings A+(lka) Stable Outlook</h4>
-                <p style="font-size: 12.5px; color: var(--text-muted); line-height: 1.45;">
-                    ශ්‍රී ලංකාවේ ප්‍රමුඛතම සහ ඉහළම මූල්‍ය ශක්තියක් සහිත HNB සමූහයේ විශ්වාසය සමඟින් ඔබේ ආයෝජනයට 100% සුරක්ෂිතතාවය.
+                <h4 style="font-size: 14.5px; color: #FFF; margin-bottom: 4px;">HNB සමූහයේ ශක්තිමත් මූල්‍ය විශ්වාසය</h4>
+                <p style="font-size: 12.3px; color: var(--text-sub); line-height: 1.45;">
+                    Fitch Ratings A+(lka) ශ්‍රේණිගත කිරීම සමඟින් ඔබේ ජීවිත රක්ෂණ සහ ආයෝජන සැලසුම් වලට ඉහළම ආරක්ෂාව.
                 </p>
             </div>
         </div>
 
-        <!-- Exclusive Benefits -->
-        <div class="section-title" data-aos="fade-up"><i class="fa-solid fa-gift"></i> නව වසරේ ගනුදෙනු සඳහා සුවිශේෂී ප්‍රතිලාභ</div>
-        <div class="benefits-grid">
-            <div class="benefit-item" data-aos="fade-up">
-                <i class="fa-solid fa-tags"></i>
+        <!-- Benefits -->
+        <div class="section-heading" data-aos="fade-up"><i class="fa-solid fa-gift"></i> නව වසරේ ගනුදෙනු සඳහා සුවිශේෂී ප්‍රතිලාභ</div>
+        <div class="benefits-stack">
+            <div class="benefit-card" data-aos="fade-up">
+                <i class="fa-solid fa-percent"></i>
                 <div>
                     <h4>නව වසරේ සුවිශේෂී වට්ටම් & දීමනා</h4>
                     <p>ජනවාරි 04 සුබ නැකතින් ආරම්භ කරන නව ආයෝජන සහ ජීවිත රක්ෂණ සැලසුම් සඳහා විශේෂ වට්ටම් සහ ප්‍රතිලාභ.</p>
                 </div>
             </div>
 
-            <div class="benefit-item" data-aos="fade-up" data-aos-delay="100">
-                <i class="fa-solid fa-chart-line"></i>
+            <div class="benefit-card" data-aos="fade-up" data-aos-delay="80">
+                <i class="fa-solid fa-seedling"></i>
                 <div>
-                    <h4>ඉහළ ප්‍රතිලාභ සහිත ඉතුරුම් සැලසුම්</h4>
-                    <p>ඔබේ දරුවන්ගේ අධ්‍යාපනය, විශ්‍රාම දිවිය සහ අනාගත සිහින වෙනුවෙන් ඉහළම ලාභාංශ සහිත ආයෝජන.</p>
+                    <h4>දරුවන්ගේ අධ්‍යාපන සහ අනාගත ඉතුරුම් සැලසුම්</h4>
+                    <p>ඔබේ දරුවන්ගේ අනාගත සිහින සහ විශ්‍රාම දිවිය වෙනුවෙන් ඉහළ ප්‍රතිලාභ සහිත විශ්වාසනීය ආයෝජන.</p>
                 </div>
             </div>
 
-            <div class="benefit-item" data-aos="fade-up" data-aos-delay="150">
-                <i class="fa-solid fa-heart-pulse"></i>
+            <div class="benefit-card" data-aos="fade-up" data-aos-delay="140">
+                <i class="fa-solid fa-shield-heart"></i>
                 <div>
-                    <h4>පවුලටම පූර්ණ සෞඛ්‍ය සහ ජීවිත රැකවරණය</h4>
-                    <p>දිවයිනේ ඕනෑම ප්‍රධාන පෙළේ රෝහලකින් කඩිනම් හිමිකම් පියවීමේ (Fast Claim Settlement) පහසුකම.</p>
-                </div>
-            </div>
-
-            <div class="benefit-item" data-aos="fade-up" data-aos-delay="200">
-                <i class="fa-solid fa-mobile-screen-button"></i>
-                <div>
-                    <h4>Smart Digital Service</h4>
-                    <p>Nilupul Lokuhewage වෙතින් ඔබටම වෙන්වූ ඩිජිටල් සේවාවන් හරහා ඕනෑම වේලාවක කඩිනම් සහාය.</p>
+                    <h4>පවුලේ සෞඛ්‍ය සහ ජීවිත ආරක්ෂාව</h4>
+                    <p>දිවයින පුරා ප්‍රධාන රෝහල් සමඟ කඩිනම් සේවා සහ හිමිකම් පියවීමේ විශ්වාසනීය වැඩපිළිවෙළ.</p>
                 </div>
             </div>
         </div>
 
         <!-- Action Buttons -->
-        <div class="cta-group" data-aos="fade-up">
-            <a href="https://wa.me/94712279963?text=Hi%20Nilupul,%202027%20January%2004%20(10:02%20AM)%20HNB%20Life%20Deniyaya%20Branch%20එකේ%20නව%20වසරේ%20ගනුදෙනු%20ආරම්භ%20කිරීමට%20මාත්%20සම්බන්ධ%20වෙනවා!" target="_blank" class="btn-whatsapp">
-                <i class="fa-brands fa-whatsapp" style="font-size: 21px;"></i> පැමිණීම තහවුරු කරන්න (Confirm RSVP)
+        <div class="action-stack" data-aos="fade-up">
+            <a href="https://wa.me/94712279963?text=Hi%20Nilupul,%202027%20January%2004%20(10:02%20AM)%20HNB%20Life%20Deniyaya%20Branch%20එකේ%20නව%20වසරේ%20ගනුදෙනු%20ආරම්භ%20කිරීමට%20මාත්%20සම්බන්ධ%20වෙනවා!" target="_blank" class="wa-confirm-btn">
+                <i class="fa-brands fa-whatsapp" style="font-size: 20px;"></i> පැමිණීම තහවුරු කරන්න (Confirm RSVP)
             </a>
 
-            <div class="btn-row">
-                <a href="https://maps.app.goo.gl/g3e8biA2qdDGePuv8" target="_blank" class="btn-secondary">
+            <div class="dual-btns">
+                <a href="https://maps.app.goo.gl/g3e8biA2qdDGePuv8" target="_blank" class="outline-gold-btn">
                     <i class="fa-solid fa-map-location-dot"></i> Google Map
                 </a>
 
-                <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=HNB+Life+New+Year+First+Transaction+-+Nilupul+Lokuhewage&dates=20270104T043200Z/20270104T063000Z&details=Auspicious+First+Transaction+2027+with+Nilupul+Lokuhewage+at+HNB+Life+Deniyaya+Branch&location=https://maps.app.goo.gl/g3e8biA2qdDGePuv8" target="_blank" class="btn-secondary">
+                <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=HNB+Life+New+Year+First+Transaction+-+Nilupul+Lokuhewage&dates=20270104T043200Z/20270104T063000Z&details=Auspicious+First+Transaction+2027+with+Nilupul+Lokuhewage+at+HNB+Life+Deniyaya+Branch&location=https://maps.app.goo.gl/g3e8biA2qdDGePuv8" target="_blank" class="outline-gold-btn">
                     <i class="fa-regular fa-calendar-plus"></i> Save Date
                 </a>
             </div>
@@ -675,54 +796,51 @@
 
         <footer>
             <p>© 2027 NILUPUL LOKUHEWAGE • HNB Life Deniyaya Branch</p>
-            <p style="margin-top: 4px; opacity: 0.7;">Next-Gen Digital Invitation</p>
+            <p style="margin-top: 4px; opacity: 0.75;">Crafted for Deniyaya & Sri Lanka</p>
         </footer>
     </div>
 
-    <!-- Scripts -->
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
     <script>
         AOS.init({ duration: 850, once: true });
 
-        const urlParams = new URLSearchParams(window.location.search);
-        const guestName = urlParams.get('name');
-        if (guestName) {
-            document.getElementById('intro-guest-name').innerText = `ආයුබෝවන් ${guestName}!`;
-            document.getElementById('guest-greeting').innerHTML = `<i class="fa-solid fa-sparkles"></i> ආයුබෝවන් ${guestName}!`;
+        // Personalized Guest Name via ?name=CustomerName
+        const params = new URLSearchParams(window.location.search);
+        const guest = params.get('name');
+        if (guest) {
+            document.getElementById('intro-guest').innerText = `ආයුබෝවන් ${guest}!`;
+            document.getElementById('hero-guest').innerHTML = `<i class="fa-solid fa-crown"></i> ආයුබෝවන් ${guest}!`;
         }
 
         function openInvitation() {
-            const intro = document.getElementById('intro-screen');
-            intro.style.opacity = '0';
+            const screen = document.getElementById('intro-screen');
+            screen.style.opacity = '0';
             setTimeout(() => {
-                intro.style.visibility = 'hidden';
+                screen.style.visibility = 'hidden';
             }, 900);
         }
 
         const targetDate = new Date("January 4, 2027 10:02:00").getTime();
-
         setInterval(() => {
             const now = new Date().getTime();
-            const distance = targetDate - now;
-
-            if (distance > 0) {
-                document.getElementById("days").innerText = Math.floor(distance / (1000 * 60 * 60 * 24));
-                document.getElementById("hours").innerText = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-                document.getElementById("minutes").innerText = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
-                document.getElementById("seconds").innerText = Math.floor((distance % (1000 * 60)) / 1000);
+            const diff = targetDate - now;
+            if (diff > 0) {
+                document.getElementById("days").innerText = Math.floor(diff / (1000 * 60 * 60 * 24));
+                document.getElementById("hours").innerText = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                document.getElementById("minutes").innerText = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+                document.getElementById("seconds").innerText = Math.floor((diff % (1000 * 60)) / 1000);
             }
         }, 1000);
 
         particlesJS("particles-js", {
             "particles": {
-                "number": { "value": 38 },
-                "color": { "value": "#F5C542" },
+                "number": { "value": 36 },
+                "color": { "value": ["#F5C542", "#86EFAC"] },
                 "shape": { "type": "circle" },
-                "opacity": { "value": 0.55, "random": true },
+                "opacity": { "value": 0.5, "random": true },
                 "size": { "value": 3, "random": true },
-                "move": { "enable": true, "speed": 1.3, "direction": "top", "random": true }
+                "move": { "enable": true, "speed": 1.2, "direction": "top", "random": true }
             }
         });
     </script>
